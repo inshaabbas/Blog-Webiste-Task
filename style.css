@@ -1,0 +1,386 @@
+/* ================== Reset & Base ================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'poppins' , sans-serif;
+    background: linear-gradient(135deg, #0a1f44 0%, #001a33 100%);
+    min-height: 100vh;
+    color: #f0f4f8;
+}
+
+/* ================== Container ================== */
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* ================== Navbar ================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #001a33;
+    padding: 15px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    margin-bottom: 30px;
+}
+
+.navbar .logo {
+    font-size: 28px;
+    color: #00bfff;
+    font-weight: 700;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-actions span {
+    font-size: 14px;
+    color: #a0c4ff;
+}
+
+.container h2{
+    margin-bottom: 20px;
+    font-family: sans-serif, 'poppins';
+}
+
+/* ================== Welcome Section ================== */
+.welcome-section {
+    margin-bottom: 30px;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #0a1f44 0%, #001a33 100%);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.welcome-section h1 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 38px;
+    color: #FFD700; 
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.welcome-section p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    color: #f5f3e7; 
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* ================== Responsive adjustments ================== */
+@media (max-width: 768px) {
+    .welcome-section h1 {
+        font-size: 30px;
+    }
+    .welcome-section p {
+        font-size: 16px;
+    }
+}
+
+
+/* ================== Buttons ================== */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: #0a3d91;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #072f6b;
+    transform: translateY(-2px);
+}
+
+.btn-success {
+    background: #1e90ff;
+    color: white;
+}
+
+.btn-success:hover {
+    background: #0073e6;
+}
+
+.btn-danger {
+    background: #ff4d4f;
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #cc3a3c;
+}
+
+/* ================== Blog Grid ================== */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.blog-card {
+    background: #0a1f44;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    transition: all 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.6);
+}
+
+.blog-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.blog-placeholder {
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(135deg, #0a3d91 0%, #001a33 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    color: #00bfff;
+}
+
+.blog-content {
+    padding: 20px;
+}
+
+.blog-category {
+    display: inline-block;
+    background: #1e90ff;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.blog-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #a0c4ff;
+    margin-bottom: 10px;
+}
+
+.blog-description {
+    font-size: 14px;
+    color: #cfd9e6;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.blog-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #7da2d3;
+    border-top: 1px solid #072f6b;
+    padding-top: 10px;
+}
+
+.blog-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* ================== Modal ================== */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #0a1f44;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 600px;
+    width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+    color: #f0f4f8;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.close-modal {
+    cursor: pointer;
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: #a0c4ff;
+}
+
+.close-modal:hover {
+    color: #ff4d4f;
+}
+
+/* ================== Form ================== */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #cfd9e6;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 2px solid #1e90ff;
+    background: #001a33;
+    color: #f0f4f8;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #00bfff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0,191,255,0.2);
+}
+
+textarea {
+    resize: vertical;
+    font-family: inherit;
+}
+
+/* ================== Messages ================== */
+.error-message {
+    background: #ff4d4f;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    display: none;
+    border-left: 4px solid #cc3a3c;
+}
+
+.success-message {
+    background: #1e90ff;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    display: none;
+    border-left: 4px solid #00bfff;
+}
+
+/* ================== Loading ================== */
+.loading {
+    text-align: center;
+    padding: 40px 0;
+    color: #00bfff;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+/* ================== Image Preview ================== */
+.image-preview {
+    margin-top: 10px;
+    max-width: 100%;
+    max-height: 200px;
+    border-radius: 6px;
+}
+
+/* ================== Hidden class ================== */
+.hidden {
+    display: none !important;
+}
+
+/* ================== Responsive ================== */
+@media (max-width: 768px) {
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* ================== Blog Actions ================== */
+.blog-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* Edit button already exists */
+.blog-actions .edit-btn {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.blog-actions .edit-btn:hover {
+    background-color: #1e7e34;
+}
+
+/* Read More button */
+.blog-actions .read-more-btn {
+    background-color: #007bff; 
+    color: white;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.blog-actions .read-more-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
